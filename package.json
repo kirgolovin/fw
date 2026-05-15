@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "@semantic-release/git": "^10.0.1",
+    "semantic-release": "25"
+  },
+  "devDependencies": {
+    "conventional-changelog-conventionalcommits": "^9.1.0"
+  }
+}

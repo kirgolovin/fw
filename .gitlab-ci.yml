@@ -1,0 +1,15 @@
+stages:
+  - release
+
+image: node:22.21.1
+
+release_job:
+  stage: release
+  variables:
+    GITLAB_TOKEN: $RELEASE_TOKEN
+  only:
+    - master
+  script:
+    - npm install
+    - npx semantic-release
+
